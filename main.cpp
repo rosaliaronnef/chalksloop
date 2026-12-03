@@ -18,12 +18,6 @@ void count_vowels() {
     (void)vowels;
 }
 
-void is_even() {
-    int n = 256;
-    bool even = (n % 2 == 0);
-    (void)even;
-}
-
 void reverse_digits() {
     int n = 12345;
     int reversed = 0;
@@ -35,19 +29,18 @@ void reverse_digits() {
 }
 
 extern "C" int subtle_cove();
-extern "C" void cedar_meadow();
-extern "C" void misty_ripple();
-extern "C" void still_hollow();
-extern "C" void misty_haven();
+extern "C" void eager_compass();
+extern "C" void amber_summit();
+extern "C" void bright_meadow();
+extern "C" void cobalt_marble();
 
 int main() {
     geometric_sum();
     count_vowels();
-    is_even();
     reverse_digits();
-    cedar_meadow();
-    misty_ripple();
-    still_hollow();
-    misty_haven();
+    eager_compass();
+    amber_summit();
+    bright_meadow();
+    cobalt_marble();
     return subtle_cove();
 }
